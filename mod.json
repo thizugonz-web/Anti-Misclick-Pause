@@ -1,0 +1,24 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "thizugonz.anti_misclick_pause",
+	"name": "Anti-Misclick Pause",
+	"version": "v1.0.0",
+	"developer": "thizugonz",
+	"description": "Bloquea por completo Reiniciar y Salir en la pausa cuando vas lejos en modo normal.",
+	"settings": {
+		"min-percent": {
+			"type": "int",
+			"name": "Porcentaje minimo (%)",
+			"description": "Bloquea los botones a partir de este porcentaje en modo normal.",
+			"default": 65,
+			"min": 10,
+			"max": 95
+		}
+	}
+}
